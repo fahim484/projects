@@ -47,7 +47,7 @@ html {
     margin: 0 auto;
 }
 
-#about, #skills {
+#about, #skills, #contact {
     padding-top: 8.1rem;
 }
 
@@ -182,7 +182,48 @@ header .banner .hero-content p {
     font-weight: 500;
     color: #737272;
 }
-
-
-
 /* skills section styles end */
+
+/* contact section styles start */
+#contact .contact-container {
+    position: relative;
+    /* width: 100%;
+    max-width: 900px; */
+    height: 18.7rem;
+    /* border-radius: 16px; */
+    overflow: hidden;
+    background: url("../images/gradient1.png"), url("../images/watch.png");
+    background-size: cover, cover;
+    background-position: center, center;
+    height: 300px;
+}
+
+#contact .contact-container .contact-content {
+    position: relative;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 3.7rem;
+    max-width: 36rem;
+}
+
+#contact .contact-container .contact-content h3 {
+  color: #FFFFFF;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+#contact .contact-container .contact-content .btn {
+  display: inline-block;
+  background: #FFFFFF;
+  color: #005FAC;
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-decoration: none;
+  /* padding: 12px 28px; */
+  /* border-radius: 6px; */
+  width: fit-content;
+}
+/* contact section styles end */
