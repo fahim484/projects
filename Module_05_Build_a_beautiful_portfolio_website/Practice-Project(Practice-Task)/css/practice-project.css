@@ -47,7 +47,7 @@ html {
     margin: 0 auto;
 }
 
-#about, #skills, #contact {
+#about, #skills, #contact, #footer {
     padding-top: 8.1rem;
 }
 
@@ -227,3 +227,69 @@ header .banner .hero-content p {
   width: fit-content;
 }
 /* contact section styles end */
+
+/* footer section styles start */
+#footer .footer-section {
+    background-color: #151414;
+    padding: 8.1rem 0;
+    color: white;
+}
+
+#footer .footer-section .footer-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+#footer .footer-section .footer-container .social {
+    max-width: 31rem;
+    width: 100%;
+}
+
+#footer .footer-section .footer-container .social h2 {
+    color: #F8F8F8;
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+#footer .footer-section .footer-container .social p {
+    color: #FFF;
+    font-size: 1rem;
+    line-height: 1.6rem;
+    margin-bottom: 1.5rem;
+}
+
+#footer .footer-section .footer-container .social .icons {
+    display: flex;
+    gap: 1.1rem;
+}
+
+#footer .footer-section .footer-container .form {
+    max-width: 21rem;
+    width: 100%;
+}
+
+#footer .footer-section .footer-container .form h5 {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: #FFF;
+    margin-bottom: 2rem;
+}
+
+#footer .footer-section .footer-container .form input[type="email"] {
+    width: 21rem;
+    padding: 1.4rem;
+    font-size: 1.2rem;
+    color: #F3F3F3;
+    background-color: #151414;
+    border: 1px solid #FFF;
+    border-radius: .5rem;
+    margin-bottom: 1rem;
+}
+
+#footer .footer-section .footer-container .form .btn {
+    background-color: #005FAC;
+    color: #FFF;
+    padding: 1.2rem 2.3rem;
+}
+/* footer section styles end */
