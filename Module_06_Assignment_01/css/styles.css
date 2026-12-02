@@ -9,6 +9,12 @@
     background: #fff;
 }
 
+
+.font-inter {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+}
+
 .container {
     width: 85%;
     max-width: 85rem;
