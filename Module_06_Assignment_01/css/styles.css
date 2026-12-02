@@ -2,5 +2,67 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    background: tomato;
 }
+
+/* shared or global or reusable or common styles start */
+.body {
+    background: #fff;
+}
+
+.container {
+    width: 85%;
+    max-width: 85rem;
+    margin: 0 auto;
+}
+
+.btn {
+    background-color: #30b869d2;
+    color: #FFF;
+    border: none;
+    padding: .8rem 1rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 0.3rem;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #30B868;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px -8px rgba(0, 0, 0, 0.3);
+}
+
+.btn:active {
+    transform: translateY(-1px);
+}
+/* shared or global or reusable or common styles end */
+
+/* navbar styles start */
+#navbar {
+    max-height: 6rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+#navbar .menu {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    list-style-type: none;
+}
+
+#navbar .menu a {
+    text-decoration: none;
+    font-size: 1rem;
+    line-height: 152%;
+    font-weight: 500;
+    color: #000000;
+}
+
+#navbar .nav-btns a {
+    text-decoration: none;
+}
+/* navbar styles end */
