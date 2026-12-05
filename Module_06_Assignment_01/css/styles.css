@@ -72,3 +72,70 @@
     text-decoration: none;
 }
 /* navbar styles end */
+
+/* hero styles start */
+#hero {
+    background: url("../images/banner/hero-bg.png") no-repeat center center;
+    background-size: cover;
+    padding: 9.66rem 0 11.22rem 0;
+    height: 100%;
+}
+
+#hero .hero-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 2rem;
+}
+
+#hero .hero-container .hero-content {
+    text-align: center;
+}
+
+#hero .hero-container .hero-content .hero-title {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: .4rem;
+    padding: .5rem .8rem;
+    border-radius: 63rem;
+    background-color: #FFFFFF;
+    max-width: 15rem;
+    width: 100%;
+    margin: 0 auto;
+    margin-bottom: 1rem;
+}
+
+#hero .hero-container .hero-content .hero-title p {
+    color: #469165;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+#hero .hero-container .hero-content h1 {
+    color: #FFF;
+    font-size: 4.5rem;
+    line-height: 6rem;
+    font-weight: 700;
+    max-width: 50rem;
+    width: 100%;
+    margin: 0 auto;
+}
+
+#hero .hero-container .hero-content h1 > span {
+    color: #30B868;
+}
+
+#hero .hero-container .hero-content p {
+    color: #FFF;
+}
+#hero .hero-container .hero-btns {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+/* hero styles end */
