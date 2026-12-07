@@ -198,4 +198,92 @@
 }
 /* note section styles end */
 
+/* brain section styles start */
+#brain {
+    padding: 7.5rem 0;
+}
+
+#brain .brain-container {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+#brain .brain-container .brain-image {
+    flex: 1;
+}
+
+#brain .brain-container .brain-image img {
+    width: 100%;
+    height: auto;
+}
+
+#brain .brain-container .brain-content {
+    flex: 1;
+}
+
+#brain .brain-container .brain-content h6 {
+    color: #469165;
+    font-size: 1rem;
+    line-height: 1.25rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+
+#brain .brain-container .brain-content h2 {
+    color: #001931;
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+#brain .brain-container .brain-content p {
+    color: #627382;
+    font-size: 1rem;
+    line-height: 1.25rem;
+    margin-bottom: 2.5rem;
+}
+
+#brain .brain-container .brain-content ul {
+    list-style-type: none;
+}
+
+#brain .brain-container .brain-content ul li {
+    margin-bottom: 1rem;
+    line-height: 1.25rem;
+    color: #001931;
+    font-weight: 500;
+}
+
+#brain .brain-container .brain-content ul li i {
+    color: #30B868;
+    width: 1.25rem;
+    height: 1.25rem;
+    display: inline-block;
+    margin-right: .38rem;
+}
+
+/* #brain .brain-container .brain-content ul li {
+    position: relative;
+    padding-left: 1.5rem;
+    margin-bottom: 1rem;
+} */
+
+/* #brain .brain-container .brain-content ul li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #FFF;
+    background-color: #30B868;
+    border-radius: 50%;
+    width: 1.2rem;
+    height: 1.2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+} */
+/* brain section styles end */
+
 /* main content styles end */
