@@ -286,4 +286,39 @@
 } */
 /* brain section styles end */
 
+/* think section styles start */
+#think {
+    padding-bottom: 7.5rem;
+}
+
+#think .think-container {
+    background-color: #F7F6F2;
+    text-align: center;
+    padding: 5rem 0;
+    border-radius: 0.75rem;
+}
+
+#think .think-container h3 {
+    color: #001931;
+    font-size: 2.5rem;
+    line-height: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+#think .think-container p {
+    color: #627382;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+#think .think-container .think-text p {
+    margin-top: 1rem;
+    color: #627382;
+    font-size: 1rem;
+    line-height: 1.25rem;
+}
+/* think section styles end */
+
 /* main content styles end */
