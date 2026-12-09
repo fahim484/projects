@@ -322,3 +322,69 @@
 /* think section styles end */
 
 /* main content styles end */
+
+/* footer content styles start */
+#footer {
+    background-color: #001931;
+    padding-top: 7.5rem;
+}
+
+#footer .footer-container .footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5rem;
+}
+
+#footer .footer-container .footer-content .social-links h4 {
+    font-size: 1.5rem;
+    line-height: 1.75rem;
+    font-weight: 500;
+    color: #FFF;
+    margin-bottom: 1rem;
+}
+
+#footer .footer-container .footer-content .social-links .footer-icons {
+    display: flex;
+    gap: 1rem;
+}
+
+#footer .footer-container .footer-content .social-links .footer-icons a {
+    text-decoration: none;
+}
+
+#footer .footer-container .footer-content .social-links .footer-icons i {
+    width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background-color: #FFF;
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#footer .footer-container .footer-content .social-links .footer-icons i:hover {
+    background-color: #30B868;
+    color: #FFF;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px -8px rgba(0, 0, 0, 0.3);
+}
+
+#footer .footer-container .footer-content .social-links .footer-icons i:active {
+    transform: translateY(-1px);
+}
+
+#footer .footer-container hr {
+    color: #E5E7EB;
+    opacity: 0.2;
+}
+
+#footer .footer-container .footer-copyright {
+    text-align: center;
+    padding: 1.88rem 0;
+    color: #FAFAFA;
+    font-size: 1rem;
+    line-height: 1.25rem;
+}
+/* footer content styles end */
