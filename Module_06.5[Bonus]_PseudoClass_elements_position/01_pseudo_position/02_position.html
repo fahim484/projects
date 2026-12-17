@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Positioning</title>
+
+    <style>
+        /* .swim-container {
+            position: relative;
+            width: 400px;
+            height: 400px;
+            border: 1px solid rgb(25, 221, 113);
+        } */
+
+        .box {
+            border: 1px solid black;
+            width: 200px;
+        }
+
+        /* .ring {
+            position: relative;
+            top: -50px;
+        } */
+
+        /* .ring {
+            position: absolute;
+            top: 50px;
+            left: 50px;
+        } */
+
+        .dummy {
+            width: 200px;
+            height: 200px;
+            background-color: rgba(181, 81, 221, 0.637);
+            border: 1px solid black;
+        }
+
+        /* .ring {
+            position: sticky;
+            top: 0px;
+        } */
+
+        .another {
+            border: 1px solid rgb(201, 221, 25);
+        }
+
+        .ring {
+            position: fixed;
+            top: 50px;
+            left: 390px;
+        }
+    </style>
+</head>
+<body>
+    <h3>CSS Positions</h3>
+
+    <p>CSS positioning allows you to control the layout and placement of elements on a web page. There are several positioning schemes available in CSS:</p>
+    <h5>The 5 CSS Position Values:</h5>
+    <ol>
+        <!-- Flow related -->
+        <li><strong>Static:</strong> This is the default positioning for all elements. Elements are positioned according to the normal flow of the document.</li>
+        <li><strong>Relative:</strong> The element is positioned relative to its normal position. You can use top, right, bottom, and left properties to adjust its position.</li>
+        <li><strong>Absolute:</strong> The element is positioned relative to its nearest positioned ancestor (not static). If there is no such ancestor, it will be positioned relative to the initial containing block (usually the viewport).</li>
+
+        <!-- Scroll related -->
+        <li><strong>Fixed:</strong> The element is positioned relative to the viewport, which means it stays in the same place even when the page is scrolled.</li>
+        <li><strong>Sticky:</strong> The element is treated as relative until it crosses a specified threshold, at which point it becomes fixed.</li>
+    </ol>
+
+    <br>
+    <br>
+
+    <div class="swim-container">
+        <div class="box boy"><img src="./images/boy.svg" alt=""></div>
+        <div class="box ring"><img src="./images/ring.svg" alt=""></div>
+        <div class="box water"><img src="./images/water.svg" alt=""></div>
+
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+    </div>
+    <div class="another">
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+    </div>
+</body>
+</html>
