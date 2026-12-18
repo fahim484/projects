@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Z axis or Z index</title>
+    <!-- <style>
+        .swim-container {
+            position: relative;
+            width: 400px;
+            height: 400px;
+            border: 1px solid rgb(25, 221, 113);
+        }
+
+        .box {
+            border: 1px solid black;
+            width: 200px;
+        }
+
+        .ring {
+            position: absolute;
+            top: 50px;
+            left: 50px;
+            z-index: 2; /* Higher z-index value */
+        }
+
+        .boy {
+            position: absolute;
+            top: 100px;
+            left: 100px;
+            z-index: 1; /* Lower z-index value */
+        }
+
+        .water {
+            position: absolute;
+            top: 150px;
+            left: 150px;
+            z-index: 0; /* Lowest z-index value */
+        }
+    </style> -->
+    <style>
+        .box {
+            position: relative;
+        }
+
+        .boy {
+            z-index: 2; /* Lower z-index value */
+        }
+
+        .ring {
+            top: -70px;
+            z-index: 1; /* Higher z-index value */
+        }
+
+        .water {
+            top: -140px;
+            z-index: 0; /* Lowest z-index value */
+        }
+    </style>
+</head>
+<body>
+    <h3>Z axis or Z index</h3>
+    <p>The Z axis or Z index is a CSS property that controls the stacking order of elements on a web page. It determines which elements appear in front of or behind other elements when they overlap. The Z index is particularly useful when working with positioned elements (elements with position values of relative, absolute, fixed, or sticky).</p>
+    <p>Elements with a higher Z index value will appear in front of elements with a lower Z index value. By default, elements have a Z index of auto, which means they will stack in the order they appear in the HTML document.</p>
+    <p>To use the Z index property, you need to set the position property of the element to relative, absolute, fixed, or sticky. Then, you can assign a Z index value to control the stacking order. The Z index value can be a positive or negative integer, with higher values indicating that the element should be displayed in front of elements with lower values.</p>
+    <p>It's important to note that the Z index only affects elements that are positioned. If an element is not positioned, it will not be affected by the Z index property.</p>
+
+
+    <section>
+        <div class="swim-container">
+            <div class="box boy"><img src="./images/boy.svg" alt=""></div>
+            <div class="box ring"><img src="./images/ring.svg" alt=""></div>
+            <div class="box water"><img src="./images/water.svg" alt=""></div>
+        </div>
+    </section>
+</body>
+</html>
