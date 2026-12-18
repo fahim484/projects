@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo Element</title>
+    <style>
+        h3::before {
+            content: "Before - ";
+            color: red;
+        }
+
+        h3::after {
+            content: " - After";
+            color: blue;
+            font-size: 12px;
+            background-color: yellow;
+        }
+
+        p::first-letter {
+            font-size: 24px;
+            color: green;
+        }
+
+        p::first-line {
+            font-weight: bold;
+            color: purple;
+        }
+
+        ::selection {
+            background-color: orange;
+            color: white;
+        }
+
+        input::placeholder {
+            /* color: gray; */
+            color: red;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <h3>Heading - 1</h3>
+    <h3>Heading - 2</h3>
+    <h3>Heading - 3</h3>
+
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus ratione repudiandae veniam vero, iure voluptas similique quod ab quisquam eum.</p>
+    <p>Voluptatum reiciendis ipsa minima, ducimus eos libero. Praesentium fugiat sunt optio, nesciunt totam commodi eum aliquid provident, incidunt odit dolore.</p>
+    <p>Similique sed quos magnam minus aut voluptates illo assumenda qui quae magni dolore officia aliquam velit dolores, soluta perspiciatis earum?</p>
+
+    <input type="text" placeholder="Enter your name">
+</body>
+</html>
