@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Query</title>
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+
+        .food {
+            border : 1px solid black;
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        .food img {
+            width: 100%;
+        }
+
+        /* Simple Media Query */
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- .container>.food*12>img[src="./images/food.jpeg"][alt="Food Item"]+h3{Food Item - $}+p{Price: \$$00.00}+p>lorem20 -->
+    <div class="container">
+        <div class="food">
+            <img src="./images/food.jpeg" alt="Food Item">
+            <h3>Food Item - 1</h3>
+            <p>Price: $100.00</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis eius molestias reiciendis labore porro earum temporibus neque illo magni dolorem!</p>
+        </div>
+        <div class="food">
+            <img src="./images/food.jpeg" alt="Food Item">
+            <h3>Food Item - 2</h3>
+            <p>Price: $200.00</p>
+            <p>Doloribus debitis ex odio quasi quidem excepturi ea, dolorem deserunt odit soluta, consequatur cumque voluptatibus voluptas, error dolores quibusdam sed.</p>
+        </div>
+        <div class="food">
+            <img src="./images/food.jpeg" alt="Food Item">
+            <h3>Food Item - 3</h3>
+            <p>Price: $300.00</p>
+            <p>Laborum rerum enim iste temporibus, quos in corrupti sunt? Vero aspernatur eum incidunt quidem minus nobis laboriosam impedit placeat repellat!</p>
+        </div>
+        <div class="food">
+            <img src="./images/food.jpeg" alt="Food Item">
+            <h3>Food Item - 4</h3>
+            <p>Price: $400.00</p>
+            <p>Ipsa cumque aliquid culpa laboriosam itaque maiores expedita, doloremque voluptates necessitatibus natus nemo quis delectus! Consectetur magni omnis voluptatum atque?</p>
+        </div>
+        <div class="food">
+            <img src="./images/food.jpeg" alt="Food Item">
+            <h3>Food Item - 5</h3>
+            <p>Price: $500.00</p>
+            <p>At, sunt consequuntur laboriosam, quae maiores quod delectus sint quas nobis facilis ex voluptas fugit fuga natus, aut totam similique.</p>
+        </div>
+        <div class="food">
+            <img src="./images/food.jpeg" alt="Food Item">
+            <h3>Food Item - 6</h3>
+            <p>Price: $600.00</p>
+            <p>Sequi impedit harum, nulla odit, corrupti est veritatis recusandae nihil perspiciatis laborum quos suscipit vitae illo voluptatibus repudiandae iste qui.</p>
+        </div>
+        <div class="food">
+            <img src="./images/food.jpeg" alt="Food Item">
+            <h3>Food Item - 7</h3>
+            <p>Price: $700.00</p>
+            <p>Perferendis id numquam quaerat labore, expedita doloremque necessitatibus nesciunt harum veritatis tenetur debitis nihil enim iste, ullam dolorum voluptate omnis.</p>
+        </div>
+        <div class="food">
+            <img src="./images/food.jpeg" alt="Food Item">
+            <h3>Food Item - 8</h3>
+            <p>Price: $800.00</p>
+            <p>Eveniet expedita commodi facilis, culpa atque quod cupiditate suscipit, alias odio amet adipisci dolor animi quis, ad fuga sint quia!</p>
+        </div>
+        <div class="food">
+            <img src="./images/food.jpeg" alt="Food Item">
+            <h3>Food Item - 9</h3>
+            <p>Price: $900.00</p>
+            <p>Dignissimos eveniet quia amet inventore quas quibusdam aliquam ullam reiciendis, maiores corporis perferendis suscipit, velit cupiditate optio aperiam expedita a.</p>
+        </div>
+        <div class="food">
+            <img src="./images/food.jpeg" alt="Food Item">
+            <h3>Food Item - 10</h3>
+            <p>Price: $1000.00</p>
+            <p>Modi quod aliquam earum obcaecati saepe, non esse necessitatibus libero, itaque vero rerum nobis unde delectus enim repellat eaque consequuntur.</p>
+        </div>
+        <div class="food">
+            <img src="./images/food.jpeg" alt="Food Item">
+            <h3>Food Item - 11</h3>
+            <p>Price: $1100.00</p>
+            <p>Quisquam, nesciunt totam? Ipsam rerum assumenda odio voluptates suscipit, ratione neque non ea, provident alias soluta. Ut vero reprehenderit eaque?</p>
+        </div>
+        <div class="food">
+            <img src="./images/food.jpeg" alt="Food Item">
+            <h3>Food Item - 12</h3>
+            <p>Price: $1200.00</p>
+            <p>Aspernatur cumque pariatur sunt quae distinctio necessitatibus aliquid quasi dolores labore atque tempora eaque, esse ducimus natus adipisci omnis excepturi.</p>
+        </div>
+    </div>
+</body>
+</html>
